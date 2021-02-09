@@ -6,7 +6,7 @@
 
 * [황서연]()
 
-* [김연요](https://github.com/DOY2021/Study/wiki/2020-02-02-%EA%B9%80%EC%97%B0%EC%9A%94)
+* [김연요](https://github.com/DOY2021/Study/wiki/2021-02-02-%EA%B9%80%EC%97%B0%EC%9A%94)
 
 * [이정윤]()
 
