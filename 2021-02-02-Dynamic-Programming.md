@@ -4,11 +4,7 @@
 
 ## 스터디 자료
 
-* [황서연]()
-
 * [김연요](https://github.com/DOY2021/Study/wiki/2021-02-02-%EA%B9%80%EC%97%B0%EC%9A%94)
-
-* [이정윤]()
 
 * [박선우](https://github.com/DOY2021/Study/wiki/2021-02-02-%EB%B0%95%EC%84%A0%EC%9A%B0)
 
